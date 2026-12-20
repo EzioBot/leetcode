@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0142-linked-list-cycle-ii](https://github.com/EzioBot/leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0148-sort-list](https://github.com/EzioBot/leetcode/tree/master/0148-sort-list) |
 | [0287-find-the-duplicate-number](https://github.com/EzioBot/leetcode/tree/master/0287-find-the-duplicate-number) |
 ## Binary Search
@@ -27,10 +28,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
+| [0142-linked-list-cycle-ii](https://github.com/EzioBot/leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0287-find-the-duplicate-number](https://github.com/EzioBot/leetcode/tree/master/0287-find-the-duplicate-number) |
 ## Linked List
 |  |
 | ------- |
+| [0142-linked-list-cycle-ii](https://github.com/EzioBot/leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0148-sort-list](https://github.com/EzioBot/leetcode/tree/master/0148-sort-list) |
 ## Divide and Conquer
 |  |
@@ -44,4 +47,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/EzioBot/leetcode/tree/master/0148-sort-list) |
+## Hash Table
+|  |
+| ------- |
+| [0142-linked-list-cycle-ii](https://github.com/EzioBot/leetcode/tree/master/0142-linked-list-cycle-ii) |
 <!---LeetCode Topics End-->

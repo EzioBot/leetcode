@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/EzioBot/leetcode/tree/master/0056-merge-intervals) |
 | [0238-product-of-array-except-self](https://github.com/EzioBot/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0287-find-the-duplicate-number](https://github.com/EzioBot/leetcode/tree/master/0287-find-the-duplicate-number) |
 ## Two Pointers
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/EzioBot/leetcode/tree/master/0056-merge-intervals) |
 | [0148-sort-list](https://github.com/EzioBot/leetcode/tree/master/0148-sort-list) |
 ## Merge Sort
 |  |
@@ -56,4 +58,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/EzioBot/leetcode/tree/master/0238-product-of-array-except-self) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/EzioBot/leetcode/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->

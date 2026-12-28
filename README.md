@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/EzioBot/leetcode/tree/master/0062-unique-paths) |
+| [0072-edit-distance](https://github.com/EzioBot/leetcode/tree/master/0072-edit-distance) |
 ## Combinatorics
 |  |
 | ------- |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/EzioBot/leetcode/tree/master/0014-longest-common-prefix) |
+| [0072-edit-distance](https://github.com/EzioBot/leetcode/tree/master/0072-edit-distance) |
 | [0208-implement-trie-prefix-tree](https://github.com/EzioBot/leetcode/tree/master/0208-implement-trie-prefix-tree) |
 ## Trie
 |  |

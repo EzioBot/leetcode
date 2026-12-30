@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/EzioBot/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/EzioBot/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0287-find-the-duplicate-number](https://github.com/EzioBot/leetcode/tree/master/0287-find-the-duplicate-number) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/EzioBot/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/EzioBot/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0142-linked-list-cycle-ii](https://github.com/EzioBot/leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0208-implement-trie-prefix-tree](https://github.com/EzioBot/leetcode/tree/master/0208-implement-trie-prefix-tree) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/EzioBot/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -93,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/EzioBot/leetcode/tree/master/0014-longest-common-prefix) |
 | [0072-edit-distance](https://github.com/EzioBot/leetcode/tree/master/0072-edit-distance) |
 | [0208-implement-trie-prefix-tree](https://github.com/EzioBot/leetcode/tree/master/0208-implement-trie-prefix-tree) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/EzioBot/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Trie
 |  |
 | ------- |
@@ -107,4 +110,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/EzioBot/leetcode/tree/master/0208-implement-trie-prefix-tree) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/EzioBot/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->

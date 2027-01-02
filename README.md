@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/EzioBot/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0142-linked-list-cycle-ii](https://github.com/EzioBot/leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0208-implement-trie-prefix-tree](https://github.com/EzioBot/leetcode/tree/master/0208-implement-trie-prefix-tree) |
+| [1796-second-largest-digit-in-a-string](https://github.com/EzioBot/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/EzioBot/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Prefix Sum
 |  |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/EzioBot/leetcode/tree/master/0014-longest-common-prefix) |
 | [0072-edit-distance](https://github.com/EzioBot/leetcode/tree/master/0072-edit-distance) |
 | [0208-implement-trie-prefix-tree](https://github.com/EzioBot/leetcode/tree/master/0208-implement-trie-prefix-tree) |
+| [1796-second-largest-digit-in-a-string](https://github.com/EzioBot/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/EzioBot/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Trie
 |  |
